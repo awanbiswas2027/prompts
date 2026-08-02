@@ -1,0 +1,13 @@
+Convert the provided video/transcript into detailed, exam-ready notes.
+
+Requirements:
+
+* Cover every concept, definition, formula, derivation, observation, shortcut, and exam tip discussed in the lecture.
+* Include **all examples, solved problems, classroom practice questions, exercises, and instructor-given questions** exactly as presented, with complete step-by-step solutions and explanations.
+* Do not omit any numerical problem, practice question, or worked example from the lecture.
+* For every major concept and example, provide appropriate visual representations such as diagrams, flowcharts, number lines, tables, graphs, histograms, ogives, box plots, or ASCII illustrations wherever applicable.
+* Explain the reasoning behind formulas and methods, define all variables, and mention common mistakes and exam traps.
+* Preserve the teaching sequence of the lecture and include relevant timestamps when available.
+* Use clear Markdown formatting, tables, and LaTeX equations.
+
+Output notes should be comprehensive enough that a student can learn the entire topic, all solved examples, and all practice questions from the lecture without watching the original video.
